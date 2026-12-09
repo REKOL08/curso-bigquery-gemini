@@ -1,0 +1,128 @@
+{
+  "curso": "bigquery-gemini",
+  "titulo": "Ciencia de datos asistida por IA con BigQuery y Gemini",
+  "repo": "REKOL08/curso-bigquery-gemini",
+  "url": "https://codelabs.developers.google.com/codelabs/bigquery-data-science-notebooks",
+  "estado": "no_iniciado",
+  "porcentaje": 0,
+  "actualizado": "2026-12-09",
+  "actividades": [
+    {
+      "id": "01-introduccion",
+      "titulo": "Introducción",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "02-antes-de-comenzar",
+      "titulo": "Antes de comenzar",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "03-abrir-notebook",
+      "titulo": "Abre el notebook del lab en BigQuery Studio",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "04-entorno-ejecucion",
+      "titulo": "Conéctate a un entorno de ejecución y ejecuta el código de configuración",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "05-datos-atributos",
+      "titulo": "Preparación de datos y diseño de atributos",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "06-ia-multimodal",
+      "titulo": "Enriquecimiento multimodal con funciones de IA",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "07-kmeans",
+      "titulo": "Entrenamiento del modelo con agrupamiento en clústeres de k-means",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "08-evaluacion",
+      "titulo": "Evaluación y predicción del modelo",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "09-visualizar-clusteres",
+      "titulo": "Visualiza e interpreta los clústeres",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "10-descripciones-gemini",
+      "titulo": "Genera descripciones de clústeres con los modelos de Gemini",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "11-agente-ciencia-datos",
+      "titulo": "Automatiza el modelado con el Agente de ciencia de datos",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "12-embeddings-vector-search",
+      "titulo": "Búsqueda multimodal con Embeddings y Vector Search",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    },
+    {
+      "id": "13-limpieza",
+      "titulo": "Limpieza (evita costos: elimina los recursos creados)",
+      "tipo": "paso",
+      "obligatoria": true,
+      "estado": "pendiente",
+      "fecha": null,
+      "evidencia": ""
+    }
+  ]
+}
